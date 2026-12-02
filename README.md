@@ -32,3 +32,8 @@
 Установить зависимости: `pip install -r requirements.txt`. Запустить `python run_all.py` (выполняет ноутбук и сохраняет outputs, модель и графики). Затем `streamlit run app.py`.
 
 Для сдачи: загрузить проект в свой GitHub-репозиторий и развернуть `app.py` в Streamlit Community Cloud. Добавить реальные ссылки в этот файл или комментарий к сдаче. Публикация требует доступа к аккаунтам и отдельно не выполнялась.
+
+## Ссылки на проект
+
+- GitHub: https://github.com/rightchel/-HW1-Regression
+- Streamlit: https://rightchel-hw1-regression.streamlit.app
